@@ -1,0 +1,16 @@
+{
+  // After running `wrangler d1 create lift-log-db`, add the returned
+  // database_id to the d1_databases entry below.
+  "name": "lift-log",
+  "main": "src/index.js",
+  "compatibility_date": "2026-06-01",
+  "observability": { "enabled": true },
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lift-log-db"
+      // "database_id": "<paste id from `wrangler d1 create lift-log-db`>"
+    }
+  ]
+}
